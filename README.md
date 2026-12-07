@@ -58,3 +58,8 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 
 **Course Room Deadlines: Realtime**
 - **Course Room Deadlines:** Mint **short-lived client tokens server-side** (`POST /v1/realtime/token/issue`); never ship your project key to the browser.
+
+## FAQ
+
+**Do I need anything besides `INFRAI_API_KEY`?**  
+No — `python3` and the key. `src/course_room/infrai_rtc.py` wraps `realtime.channel.create` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a edtech room access example that is the entire dependency story.
